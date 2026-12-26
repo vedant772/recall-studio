@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Recall Studio</title><link rel="stylesheet" href="/style.css"></head>
+<body>
+<div class="layout">
+<aside><div class="brand"><div class="brand-icon">✳</div><div>Recall<span>Studio</span></div></div>
+<div class="label">WORKSPACE</div>
+<nav id="nav"><button data-page="overview" class="selected"><span>▦</span> Overview</button><button data-page="review"><span>◈</span> Study session</button><button data-page="library"><span>▤</span> Card library</button><button data-page="insights"><span>▥</span> Insights</button></nav>
+<div class="aside-bottom"><div class="avatar">RS</div><div><b>Personal space</b><small>Local workspace</small></div></div></aside>
+<main><div class="top"><div id="crumb">Workspace / Overview</div><div class="status"><i></i> Saved locally</div></div>
+<div id="content"></div></main></div>
+<dialog id="editor"><form id="card-form"><div class="dialog-head"><h2>New flashcard</h2><button type="button" id="cancel" class="ghost">Close</button></div>
+<label>Deck name<input name="deck" required maxlength="40" placeholder="e.g. JavaScript"></label>
+<label>Question<textarea name="front" required maxlength="500" rows="3"></textarea></label>
+<label>Answer<textarea name="back" required maxlength="1200" rows="4"></textarea></label>
+<button class="primary" type="submit">Save card</button></form></dialog>
+<script type="module" src="/src/app.mjs"></script></body></html>
